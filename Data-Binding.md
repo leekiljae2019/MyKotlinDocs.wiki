@@ -1,15 +1,13 @@
-#1. DataBinding이란?
+# 1. DataBinding이란?
 Android API Level 7 이후부터는 데이터 바인딩을 지원한다.
 DataBinding이란 xml에 데이터를 바인딩하여 불필요한 코드를 줄이는 방법으로, 보통 MVP or MVVM 패턴을 구현 할 때 사용한다.
 DataBinding 라이브러리는 프로그래매틱 방식이 아니라 선언적 형식으로 레이아웃의 UI 구성요소를 앱의 데이터 소스와 
 결합할 수 있는 지원 라이브러리이다.
 레이아웃은 흔히 UI 프레임워크 메서드를 호출하는 코드가 포함된 활동에서 정의된다. 
 예를 들어 아래 코드는 findViewById()를 호출하여 TextView 위젯을 찾아 viewModel 변수의 userName 속성에 결합하는 예이다.
-
-findViewById<TextView>(R.id.sample_text).apply {
+<code>findViewById<TextView>(R.id.sample_text).apply {
         text = viewModel.userName
-}
-
+}</code>
 하지만 DataBinding 라이브러리를 사용하면 위의 Kotlin 코드를 호출할 필요가 없다. 
 
 <TextView
